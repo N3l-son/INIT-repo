@@ -1,2 +1,3 @@
 # My Programming Languages
-1. Python - Great for beginnres
+1. Python - Great for beginners
+3. Java - Enterprise ready
